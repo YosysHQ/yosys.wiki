@@ -6,10 +6,13 @@ That being said, most of your workflow can still be done using Yosys, Icarus Ver
 
 This page will show how to get commonly used Vivado functionality with Yosys.
 
-# Testing
+# Simulation
 TODO
 
 # Wave Viewer
+TODO
+
+# Post-Synthesis Simulation
 TODO
 
 # Elaborated Design Schematic / RTL Schematic
