@@ -20,3 +20,7 @@ The table on this page aims to keep track of which FPGA primitives are supported
 | ├ Local        | ✔️              |
 | ├ Global       | ✔️              |
 | └ Long wires   | ❌              |
+| Timing         | ✔️              |
+| ├ Logic        | ✔️              |
+| ├ Routing      | ✔️              |
+| └ IO buffer    | ✔️              |
