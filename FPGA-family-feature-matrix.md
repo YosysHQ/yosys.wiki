@@ -8,7 +8,7 @@ The table on this page aims to keep track of which FPGA primitives are supported
 |----------------|-----------------|----------------|-----------------|----------------|----------------|-----------------|
 | Project        | Apicula         |Facade/Trellis  | Trellis         | prjoxide       | Icestorm       | Mistral         |
 | Logic Slice    | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧 (no extended-LUT7)     |
-| ├ LUTRAM       | ❌              |❌              |✔️                |✔️              |❌ (N/A)        |🚧 (no MLAB init)         |
+| ├ LUTRAM       | 🚧              |❌              |✔️                |✔️              |❌ (N/A)        |🚧 (no MLAB init)         |
 | └ ALU          | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (no share chain)       |
 | IO buffer      | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧                        |
 | ├ IO standards | ✔️              |⚠️              |✔️                |🚧              |✔️              |❌                        |
