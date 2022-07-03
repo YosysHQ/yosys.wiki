@@ -12,14 +12,14 @@ The table on this page aims to keep track of which FPGA primitives are supported
 | └ ALU          | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (no share chain)       |
 | IO buffer      | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧                        |
 | ├ IO standards | ✔️              |⚠️              |✔️                |🚧              |✔️              |❌                        |
-| └ DDR/SERDES   | ❌              |❌              |✔️                |🚧              |✔️              |❌                        |
+| └ DDR/SERDES   | 🚧              |❌              |✔️                |🚧              |✔️              |❌                        |
 | Block RAM      | ❌              |❌              |✔️                |✔️              |✔️              |🚧 (no TDP, no 8x20 mode) |
 | DSP            | ❌              |❌              |✔️                |✔️              |✔️ (up5k only)  |❌                        |
 | PLL            | ❌              |❌              |✔️                |⚠️              |✔️              |❌                        |
 | Routing        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
 | ├ Local        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
 | ├ Global       | ✔️              |🚧              |✔️                |✔️              |✔️              |⚠️                        |
-| └ Long wires   | ❌              |❌ (N/A)        |❌ (N/A)          |❌ (N/A)        |❌ (N/A)        |❌ (N/A)                  |
+| └ Long wires   | ✔️              |❌ (N/A)        |❌ (N/A)          |❌ (N/A)        |❌ (N/A)        |❌ (N/A)                  |
 | Timing         | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
 | ├ Logic        | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
 | ├ Routing      | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
