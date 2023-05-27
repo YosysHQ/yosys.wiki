@@ -20,9 +20,9 @@ The table on this page aims to keep track of which FPGA primitives are supported
 | ├ Local        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
 | ├ Global       | ✔️              |🚧              |✔️                |✔️              |✔️              |⚠️                        |
 | └ Long wires   | ✔️              |❌ (N/A)        |❌ (N/A)          |❌ (N/A)        |❌ (N/A)        |❌ (N/A)                  |
-| Timing         | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
-| ├ Logic        | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
-| ├ Routing      | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (nominal delays only)  |
+| Timing         | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
+| ├ Logic        | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
+| ├ Routing      | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
 | └ IO buffer    | ✔️              |❌              |🚧                |🚧              |❌              |❌                        |
 
 | symbol | meaning                              |
