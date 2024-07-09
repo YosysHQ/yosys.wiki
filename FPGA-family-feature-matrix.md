@@ -8,22 +8,22 @@ The table on this page aims to keep track of which FPGA primitives are supported
 |----------------|-----------------|----------------|-----------------|----------------|----------------|-----------------|
 | Project        | Apicula         |Facade/Trellis  | Trellis         | prjoxide       | Icestorm       | Mistral         |
 | Logic Slice    | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧 (no extended-LUT7)     |
-| ├ LUTRAM       | 🚧              |❌              |✔️                |✔️              |❌ (N/A)        |🚧 (no MLAB init)         |
-| └ ALU          | ✔️              |❌              |✔️                |✔️              |✔️              |🚧 (no share chain)       |
+| ├ LUTRAM       | 🚧              |✔️              |✔️                |✔️              |❌ (N/A)        |🚧 (no MLAB init)         |
+| └ ALU          | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧 (no share chain)       |
 | IO buffer      | ✔️              |✔️              |✔️                |✔️              |✔️              |🚧                        |
-| ├ IO standards | ✔️              |⚠️              |✔️                |🚧              |✔️              |❌                        |
-| └ DDR/SERDES   | 🚧              |❌              |✔️                |🚧              |✔️              |❌                        |
-| Block RAM      | ❌              |❌              |✔️                |✔️              |✔️              |🚧 (no TDP, no 8x20 mode) |
+| ├ IO standards | ✔️              |✔️              |✔️                |🚧              |✔️              |❌                        |
+| └ DDR/SERDES   | 🚧              |✔️              |✔️                |🚧              |✔️              |❌                        |
+| Block RAM      | ❌              |✔️              |✔️                |✔️              |✔️              |🚧 (no TDP, no 8x20 mode) |
 | DSP            | ❌              |❌              |✔️                |✔️              |✔️ (up5k only)  |❌                        |
 | PLL            | ❌              |❌              |✔️                |⚠️              |✔️              |❌                        |
 | Routing        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
 | ├ Local        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
 | ├ Global       | ✔️              |🚧              |✔️                |✔️              |✔️              |⚠️                        |
 | └ Long wires   | ✔️              |❌ (N/A)        |❌ (N/A)          |❌ (N/A)        |❌ (N/A)        |❌ (N/A)                  |
-| Timing         | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
-| ├ Logic        | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
-| ├ Routing      | ✔️              |❌              |✔️                |✔️              |✔️              |⚠️                        |
-| └ IO buffer    | ✔️              |❌              |🚧                |🚧              |❌              |❌                        |
+| Timing         | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
+| ├ Logic        | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
+| ├ Routing      | ✔️              |✔️              |✔️                |✔️              |✔️              |⚠️                        |
+| └ IO buffer    | ✔️              |✔️              |🚧                |🚧              |❌              |❌                        |
 
 | symbol | meaning                              |
 |--------|--------------------------------------|
